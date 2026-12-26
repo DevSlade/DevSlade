@@ -38,11 +38,74 @@ I lead games, websites and Python tools from idea to release. I orchestrate AI c
 
 I plan the work, coordinate the agents, then test and review what they make. Agents write most of the code.
 
-## Roblox showcase: Dig & Display
+## Live game: Dig & Display
 
 <a href="https://github.com/DevSlade/dig-and-display-showcase"><img src="img/dig-display.jpg" alt="Dig and Display: digging up an artifact, cleaning it, then showing it in a museum case" width="100%"></a>
 
 My live multiplayer museum game, with 9 dig sites and 215 treasures. **[See how it's built](https://github.com/DevSlade/dig-and-display-showcase)** or **[play it](https://www.roblox.com/games/109596934153786/Dig-Display-Christmas-Event)**.
+
+## More games
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://capybaracartel.com/holler-pop/"><img src="img/games/holler-pop.jpg" alt="Holler Pop logo with colorful bottles and a golden barrel" width="100%"></a>
+      <br><strong><a href="https://capybaracartel.com/holler-pop/">Holler Pop</a></strong>
+      <br><sub>Coming soon · Android · Unity, C#</sub>
+      <br>A country-flavored match-3 puzzle game with 100 levels across 10 chapters. It plays offline.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://capybaracartel.com/#whiskeyville"><img src="img/games/whiskeyville.jpg" alt="A small Appalachian town with tin roofs, dirt roads and townsfolk" width="100%"></a>
+      <br><strong><a href="https://capybaracartel.com/#whiskeyville">Whiskeyville</a></strong>
+      <br><sub>In development · Android · Unity, C#</sub>
+      <br>A town-builder set in 1933 Appalachia. Start with one copper still and bring a ghost town back to life.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="img/games/ragdoll-royale.jpg" alt="Two Roblox fighters in an arena, one landing a kick" width="100%">
+      <br><strong>Ragdoll Royale</strong>
+      <br><sub>In development · Roblox, Luau</sub>
+      <br>An arena fighting game with ragdoll physics and a full tournament show: walkouts, a live crowd and a podium.
+    </td>
+    <td width="50%" valign="top">
+      <img src="img/games/tank-battle.jpg" alt="A riveted First World War tank in a hangar yard" width="100%">
+      <br><strong>Tank battle game</strong>
+      <br><sub>In development · Roblox, Luau</sub>
+      <br>Armor angle, shell drop and crew damage decide each hit, and an x-ray replay shows what the shell went through.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="img/games/catch-a-tornado.jpg" alt="A truck chasing a tornado, with a tornado trapped in a bottle" width="100%">
+      <br><strong>Catch a Tornado</strong>
+      <br><sub>Prototype · Roblox, Luau</sub>
+      <br>Chase storms in a truck, trap them in bottles and use them to power your shelter.
+    </td>
+    <td width="50%" valign="top">
+      <img src="img/games/capy-sumo.jpg" alt="A round sumo ring floating in a hot spring, with the words The ring is shrinking" width="100%">
+      <br><strong>Capy Sumo</strong>
+      <br><sub>Prototype · Roblox, Luau</sub>
+      <br>Eight wobbly capybaras shove each other off a floating ring. Bots fill the empty spots.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="img/games/snowball.jpg" alt="A capybara standing on a giant snowball beside a toy factory" width="100%">
+      <br><strong>Snowball +1</strong>
+      <br><sub>Prototype · Roblox, Luau</sub>
+      <br>Roll a snowball that keeps growing, and swallow anything smaller. One control, built for phones.
+    </td>
+    <td width="50%" valign="top">
+      <img src="img/games/night-delivery.jpg" alt="A delivery scooter on a neon street at 3 AM with a new order on screen" width="100%">
+      <br><strong>Night delivery horror game</strong>
+      <br><sub>Prototype · Roblox, Luau</sub>
+      <br>Take food orders through a strange town at night, photograph each drop-off and get back alive.
+    </td>
+  </tr>
+</table>
+
+**[See all my prototypes and experiments](https://jamesstewartdev.github.io/prototypes.html)**
 
 ## Code you can read
 
@@ -53,11 +116,6 @@ My live multiplayer museum game, with 9 dig sites and 215 treasures. **[See how 
 | [cliplog](https://github.com/DevSlade/cliplog) | Saves clipboard history from the Windows system tray |
 | [invoice-tracker](https://github.com/DevSlade/invoice-tracker) | Builds an Excel workbook that shows who owes money |
 | [website-demos](https://github.com/DevSlade/website-demos) | Sample sites for a restaurant, a contractor and an auto shop |
-
-## In development
-
-- **Ragdoll Royale:** arena fighting game with a tournament show, Roblox
-- **[Holler Pop](https://capybaracartel.com/holler-pop/):** match-3 puzzle game, Unity and Android
 
 ## Want to see more code?
 
