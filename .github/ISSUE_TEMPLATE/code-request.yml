@@ -1,0 +1,26 @@
+name: Ask to see more code
+description: Tell me which project you'd like to look at
+title: "Code request: "
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. For anything private, use the email on my website: https://jamesstewartdev.github.io/#contact"
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project?
+      options:
+        - Video transcript library
+        - Rental finder
+        - Web research crawler
+        - Data forecasting platform
+        - Dig & Display (Roblox)
+        - Something else on my website
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you like to see, and why?
+    validations:
+      required: true
