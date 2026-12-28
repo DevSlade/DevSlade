@@ -8,7 +8,7 @@
   <a href="https://capybaracartel.com/"><img alt="Capybara Cartel" src="https://img.shields.io/badge/Capybara%20Cartel-8b4513?style=for-the-badge"></a>
 </p>
 
-I lead games, websites and Python tools from idea to release. I orchestrate AI coding agents, set the technical requirements and own the quality. I've also built HTML websites by hand, and I won my high school class's game development contest.
+I'm a game developer and technical troubleshooter in Tennessee. I lead games, websites and Python tools from idea to release: I orchestrate AI coding agents, set the technical requirements and test everything before I call it done.
 
 ## Skills and tools
 
@@ -216,6 +216,15 @@ My live multiplayer museum game, with 9 dig sites and 215 treasures. **[See how 
 | [cliplog](https://github.com/DevSlade/cliplog) | Saves clipboard history from the Windows system tray |
 | [invoice-tracker](https://github.com/DevSlade/invoice-tracker) | Builds an Excel workbook that shows who owes money |
 | [website-demos](https://github.com/DevSlade/website-demos) | Sample sites for a restaurant, a contractor and an auto shop |
+
+## A bit more about me
+
+- **Fixing things:** I'm the person friends and locals call when a computer, game or mod stops working.
+- **Quality and training:** At my full-time production job I train new people, calibrate equipment, check results against set targets and work with the lab when a number looks wrong. I bring the same habits to software.
+- **Where I started:** AP Computer Science, a pile of hand-built HTML websites, and a 2D platformer in Construct 3 that won my team our class's game development contest.
+- **Modding:** Arma 3 missions, plus a Minecraft mod for my friends with custom ores, animals and plenty of inside jokes.
+- **Certifications:** CompTIA IT Fundamentals (ITF+). Course badges from Anthropic ([Claude Code in action](https://academy.claude.com/verify/f20fd60daf8bbb3b85f5db06486851c4), [Building effective human-agent teams](https://academy.claude.com/verify/6842fd85ac2ad97679ba3ec0bddf7d68), [Claude 101](https://academy.claude.com/verify/c8808e31d5e351f66e10f31f28231735)) and Cisco ([IT Customer Support Basics](https://www.credly.com/badges/fd54eee8-92fe-4a87-b2b3-a7b17a778aab)).
+- **Off the clock:** Chess, strategy games and hiking. Fall Creek Falls is my favorite trail, and the Walls of Jericho is the hardest so far.
 
 ## Want to see more code?
 
