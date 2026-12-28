@@ -14,8 +14,6 @@ I'm a game developer and technical troubleshooter in Tennessee. I lead games, we
 
 <sub>Everything here comes from games, tools and websites I've built, led or modded.</sub>
 
-**Languages**
-
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
   <img alt="Luau" src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&amp;logo=luau&amp;logoColor=white">
@@ -30,11 +28,6 @@ I'm a game developer and technical troubleshooter in Tennessee. I lead games, we
   <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square">
   <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white">
   <img alt="Markdown" src="https://img.shields.io/badge/Markdown-333333?style=flat-square&amp;logo=markdown&amp;logoColor=white">
-</p>
-
-**AI and agents**
-
-<p>
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&amp;logo=claude&amp;logoColor=white">
   <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=flat-square&amp;logo=anthropic&amp;logoColor=white">
   <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square">
@@ -53,11 +46,6 @@ I'm a game developer and technical troubleshooter in Tennessee. I lead games, we
   <img alt="RAG" src="https://img.shields.io/badge/RAG-8B4513?style=flat-square">
   <img alt="Vector search" src="https://img.shields.io/badge/Vector%20search-8B4513?style=flat-square">
   <img alt="Prompt design" src="https://img.shields.io/badge/Prompt%20design-8B4513?style=flat-square">
-</p>
-
-**Games**
-
-<p>
   <img alt="Roblox Studio" src="https://img.shields.io/badge/Roblox%20Studio-00A2FF?style=flat-square&amp;logo=robloxstudio&amp;logoColor=white">
   <img alt="Rojo" src="https://img.shields.io/badge/Rojo-E13835?style=flat-square">
   <img alt="Unity" src="https://img.shields.io/badge/Unity-222222?style=flat-square&amp;logo=unity&amp;logoColor=white">
@@ -70,11 +58,6 @@ I'm a game developer and technical troubleshooter in Tennessee. I lead games, we
   <img alt="Minecraft modding" src="https://img.shields.io/badge/Minecraft%20modding-5A7D3A?style=flat-square">
   <img alt="Arma 3 Eden Editor" src="https://img.shields.io/badge/Arma%203%20Eden%20Editor-4B5320?style=flat-square">
   <img alt="Blender" src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&amp;logo=blender&amp;logoColor=white">
-</p>
-
-**Data and machine learning**
-
-<p>
   <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white">
   <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white">
   <img alt="SciPy" src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&amp;logo=scipy&amp;logoColor=white">
@@ -89,11 +72,6 @@ I'm a game developer and technical troubleshooter in Tennessee. I lead games, we
   <img alt="OpenStreetMap" src="https://img.shields.io/badge/OpenStreetMap-5B8C3A?style=flat-square&amp;logo=openstreetmap&amp;logoColor=white">
   <img alt="GPX and geodata" src="https://img.shields.io/badge/GPX%20and%20geodata-5B8C3A?style=flat-square">
   <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square">
-</p>
-
-**Web and back end**
-
-<p>
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white">
   <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-0B6246?style=flat-square">
@@ -103,11 +81,6 @@ I'm a game developer and technical troubleshooter in Tennessee. I lead games, we
   <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2D8A3E?style=flat-square">
   <img alt="Web crawling" src="https://img.shields.io/badge/Web%20crawling-0B6246?style=flat-square">
   <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&amp;logo=githubpages&amp;logoColor=white">
-</p>
-
-**Tools and systems**
-
-<p>
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white">
@@ -119,11 +92,6 @@ I'm a game developer and technical troubleshooter in Tennessee. I lead games, we
   <img alt="Google Workspace" src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&amp;logo=google&amp;logoColor=white">
   <img alt="Microsoft 365" src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square">
   <img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&amp;logo=obsidian&amp;logoColor=white">
-</p>
-
-**Creative**
-
-<p>
   <img alt="Canva" src="https://img.shields.io/badge/Canva-00A3A8?style=flat-square">
   <img alt="Paint.NET" src="https://img.shields.io/badge/Paint.NET-3A6EA5?style=flat-square">
   <img alt="Audacity" src="https://img.shields.io/badge/Audacity-0000CC?style=flat-square&amp;logo=audacity&amp;logoColor=white">
