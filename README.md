@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jamesstewartdev.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/workshop.png"><img src="img/workshop.gif" alt="James Stewart: I build games, tools and websites. Pixel-art capybaras code, fix servers, test a game and build a robot in a workshop while the boss checks their work." width="100%"></picture></a>
+  <a href="https://jamesstewartdev.github.io/"><img src="img/workshop.gif" alt="James Stewart: I build games, tools and websites. Pixel-art capybaras code, fix servers, test a game and build a robot in a workshop while the boss checks their work." width="100%"></a>
 </p>
 
 <p align="center">
