@@ -23,7 +23,7 @@ I'm a game developer in Tennessee. I make Roblox and Unity games, Python tools a
       <a href="https://www.roblox.com/games/109596934153786/Dig-Display-Christmas-Event"><img src="img/games/dig-display.gif" alt="Cleaning a statue at a workbench, then a T. rex skeleton on display" width="100%"></a>
       <br><strong><a href="https://www.roblox.com/games/109596934153786/Dig-Display-Christmas-Event">Dig &amp; Display</a></strong>
       <br><sub>Live · Roblox, Luau</sub>
-      <br>A multiplayer museum game with 9 dig sites and 215 treasures. <a href="https://github.com/DevSlade/dig-and-display-showcase">See how it's built</a>
+      <br>A multiplayer museum game with 9 dig sites and 215 treasures. <a href="https://github.com/LogicalCapybara/dig-and-display-showcase">See how it's built</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.roblox.com/games/76991582418749/Ragdoll-Royale"><img src="img/games/ragdoll-royale.gif" alt="Wobbly fighters hitting each other with oversized weapons" width="100%"></a>
@@ -96,8 +96,8 @@ Everything in these clips is demo data.
       <br>A chess coach that turns your own mistakes into drills.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/DevSlade/sitecheck"><img src="img/tools/sitecheck.gif" alt="sitecheck listing what is fine and what to fix on a page" width="100%"></a>
-      <br><strong><a href="https://github.com/DevSlade/sitecheck">sitecheck</a></strong>
+      <a href="https://github.com/LogicalCapybara/sitecheck"><img src="img/tools/sitecheck.gif" alt="sitecheck listing what is fine and what to fix on a page" width="100%"></a>
+      <br><strong><a href="https://github.com/LogicalCapybara/sitecheck">sitecheck</a></strong>
       <br><sub>Python</sub>
       <br>Reads a home page and says what's worth fixing.
     </td>
@@ -110,14 +110,14 @@ Everything in these clips is demo data.
 
 | Project | What it does |
 |---|---|
-| [dig-and-display-showcase](https://github.com/DevSlade/dig-and-display-showcase) | Fair odds, safe trading and saves from my live Roblox game |
-| [code-samples](https://github.com/DevSlade/code-samples) | Pieces of my video transcriber, rental finder, web crawler and data forecasting tool |
-| [sitecheck](https://github.com/DevSlade/sitecheck) | Checks a small business's home page and says what to fix |
-| [cliplog](https://github.com/DevSlade/cliplog) | Saves clipboard history from the Windows system tray |
-| [invoice-tracker](https://github.com/DevSlade/invoice-tracker) | Builds an Excel workbook that shows who owes money |
-| [website-demos](https://github.com/DevSlade/website-demos) | Sample sites for a restaurant, a contractor and an auto shop |
+| [dig-and-display-showcase](https://github.com/LogicalCapybara/dig-and-display-showcase) | Fair odds, safe trading and saves from my live Roblox game |
+| [code-samples](https://github.com/LogicalCapybara/code-samples) | Pieces of my video transcriber, rental finder, web crawler and data forecasting tool |
+| [sitecheck](https://github.com/LogicalCapybara/sitecheck) | Checks a small business's home page and says what to fix |
+| [cliplog](https://github.com/LogicalCapybara/cliplog) | Saves clipboard history from the Windows system tray |
+| [invoice-tracker](https://github.com/LogicalCapybara/invoice-tracker) | Builds an Excel workbook that shows who owes money |
+| [website-demos](https://github.com/LogicalCapybara/website-demos) | Sample sites for a restaurant, a contractor and an auto shop |
 
-Most of my work is private. If you'd like to see more of something, **[ask me here](https://github.com/DevSlade/DevSlade/issues/new?template=code-request.yml)** or [through my website](https://jamesstewartdev.github.io/#contact).
+Most of my work is private. If you'd like to see more of something, **[ask me here](https://github.com/LogicalCapybara/LogicalCapybara/issues/new?template=code-request.yml)** or [through my website](https://jamesstewartdev.github.io/#contact).
 
 ## Skills and tools
 
