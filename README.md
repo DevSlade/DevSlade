@@ -93,7 +93,7 @@ Everything in these clips is demo data.
       <img src="img/tools/gambit-gym.gif" alt="A druid gives a chess hint, then shows the checkmate" width="100%">
       <br><strong>Gambit Gym</strong>
       <br><sub>JavaScript, Node.js, Stockfish</sub>
-      <br>A chess coach that turns your own mistakes into drills.
+      <br>A chess coach that turns your own mistakes into drills. I built it as my own alternative to Chess.com's paywall, so I could make the features myself and customize my training.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/LogicalCapybara/sitecheck"><img src="img/tools/sitecheck.gif" alt="sitecheck listing what is fine and what to fix on a page" width="100%"></a>
