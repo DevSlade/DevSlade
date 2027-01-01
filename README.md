@@ -6,10 +6,11 @@
   <a href="https://jamesstewartdev.github.io/"><img alt="My website" src="https://img.shields.io/badge/My%20website-e8803a?style=for-the-badge"></a>
   <a href="https://www.roblox.com/games/109596934153786/Dig-Display-Christmas-Event"><img alt="Play Dig & Display" src="https://img.shields.io/badge/Play%20Dig%20%26%20Display-6b3a1e?style=for-the-badge&logo=roblox&logoColor=ffbe68"></a>
   <a href="https://www.roblox.com/games/76991582418749/Ragdoll-Royale"><img alt="Play Ragdoll Royale" src="https://img.shields.io/badge/Play%20Ragdoll%20Royale-6b3a1e?style=for-the-badge&logo=roblox&logoColor=ffbe68"></a>
+  <a href="https://logicalcapybara.itch.io/"><img alt="Play my browser games on itch.io" src="https://img.shields.io/badge/itch.io%20games-6b3a1e?style=for-the-badge&logo=itchdotio&logoColor=ffbe68"></a>
   <a href="https://jamesstewartdev.github.io/#contact"><img alt="Contact me" src="https://img.shields.io/badge/Contact%20me-e8803a?style=for-the-badge"></a>
 </p>
 
-I'm a game developer in Tennessee. I make Roblox and Unity games, Python tools and small-business websites, and I test everything before I call it done.
+I'm a game developer in Tennessee. I make Roblox, Unity and browser games, Python tools and small-business websites, and I test everything before I call it done.
 
 **Open to remote and contract work.** [Tell me what you need](https://jamesstewartdev.github.io/#contact)
 
@@ -29,7 +30,42 @@ I'm a game developer in Tennessee. I make Roblox and Unity games, Python tools a
       <a href="https://www.roblox.com/games/76991582418749/Ragdoll-Royale"><img src="img/games/ragdoll-royale.gif" alt="Wobbly fighters hitting each other with oversized weapons" width="100%"></a>
       <br><strong><a href="https://www.roblox.com/games/76991582418749/Ragdoll-Royale">Ragdoll Royale</a></strong>
       <br><sub>Live · Roblox, Luau</sub>
-      <br>Silly weapons and a full tournament show, with 56 automated tests and bots to fill empty seats.
+      <br>Silly weapons and a full tournament show, with 82 automated tests and bots to fill empty seats.
+    </td>
+  </tr>
+</table>
+
+## Free browser games
+
+I built these four for one game jam in December 2026. They run on phones and computers, with nothing to install. **[See them all on itch.io](https://logicalcapybara.itch.io/)**
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://logicalcapybara.itch.io/ten-masters-one-nap"><img src="img/games/ten-masters.jpg" alt="Two swordsmen cross blades over a sleeping capybara" width="100%"></a>
+      <br><strong><a href="https://logicalcapybara.itch.io/ten-masters-one-nap">Ten Masters, One Nap</a></strong>
+      <br><sub>Free · JavaScript, Three.js</sub>
+      <br>Ten deadly masters come for one sleeping capybara. He dodges in his sleep, then you watch the fight back as a kung fu film.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://logicalcapybara.itch.io/zapstory"><img src="img/games/zapstory.jpg" alt="A green dinosaur falling in love with a fridge" width="100%"></a>
+      <br><strong><a href="https://logicalcapybara.itch.io/zapstory">Zapstory</a></strong>
+      <br><sub>Free · JavaScript, Three.js</sub>
+      <br>Somebody dropped a fridge on the dinosaurs. You have 10 seconds to zap what doesn't belong, across 24 eras of history.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://logicalcapybara.itch.io/ten-gods"><img src="img/games/ten-gods.jpg" alt="A hooded god with many eyes, drawn in ink" width="100%"></a>
+      <br><strong><a href="https://logicalcapybara.itch.io/ten-gods">Ten Gods: The Last Fire</a></strong>
+      <br><sub>Free · JavaScript, Three.js</sub>
+      <br>The gods took the sun. Climb the World Tree with a throwing axe and take it back. Best on a computer.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://logicalcapybara.itch.io/ten-gods-2"><img src="img/games/ten-gods-2.jpg" alt="A carved god with many eyes under a red sky" width="100%"></a>
+      <br><strong><a href="https://logicalcapybara.itch.io/ten-gods-2">Ten Gods II: Before the End</a></strong>
+      <br><sub>Free · JavaScript, Three.js</sub>
+      <br>The sequel. Explore a world that looks carved by hand, then end the gods before they end everything.
     </td>
   </tr>
 </table>
@@ -104,7 +140,7 @@ Everything in these clips is demo data.
   </tr>
 </table>
 
-**[See all 28 tools and how they work](https://jamesstewartdev.github.io/software.html)**
+**[See all 30 tools and how they work](https://jamesstewartdev.github.io/software.html)**
 
 ## Code you can read
 
@@ -115,7 +151,7 @@ Everything in these clips is demo data.
 | [sitecheck](https://github.com/LogicalCapybara/sitecheck) | Checks a small business's home page and says what to fix |
 | [cliplog](https://github.com/LogicalCapybara/cliplog) | Saves clipboard history from the Windows system tray |
 | [invoice-tracker](https://github.com/LogicalCapybara/invoice-tracker) | Builds an Excel workbook that shows who owes money |
-| [website-demos](https://github.com/LogicalCapybara/website-demos) | Sample sites for a restaurant, a contractor and an auto shop |
+| [website-demos](https://github.com/LogicalCapybara/website-demos) | Nine sample small-business sites, from a restaurant to a motel |
 
 Most of my work is private. If you'd like to see more of something, **[ask me here](https://github.com/LogicalCapybara/LogicalCapybara/issues/new?template=code-request.yml)** or [through my website](https://jamesstewartdev.github.io/#contact).
 
